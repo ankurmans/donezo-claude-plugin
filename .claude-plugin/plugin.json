@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "donezo-inbox",
+  "version": "1.0.0",
+  "description": "Search, read, triage and draft email across your Gmail and Google Workspace inboxes in Donezo Inbox. Sending, scheduling, forwarding and deleting wait for your approval unless you allow them.",
+  "author": {
+    "name": "Donezo Inbox",
+    "email": "support@donezoinbox.com",
+    "url": "https://donezoinbox.com"
+  },
+  "homepage": "https://donezoinbox.com/integrations/claude-and-codex/",
+  "repository": "https://github.com/ankurmans/donezo-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "gmail",
+    "google-workspace",
+    "inbox",
+    "triage",
+    "calendar"
+  ],
+  "skills": [
+    "./skills/donezo-inbox"
+  ],
+  "privacyPolicyUrl": "https://donezoinbox.com/privacy/",
+  "icon": "./.claude-plugin/icon.png"
+}
