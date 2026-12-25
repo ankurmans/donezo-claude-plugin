@@ -1,8 +1,5 @@
 {
   "mcpServers": {
-    "donezo": {
-      "type": "http",
-      "url": "https://donezoinbox.com/mcp"
-    }
+    "donezo-inbox": { "type": "http", "url": "https://donezoinbox.com/mcp" }
   }
 }

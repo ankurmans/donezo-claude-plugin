@@ -1,27 +1,33 @@
 {
-  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "donezo-inbox",
-  "version": "1.0.0",
-  "description": "Search, read, triage and draft email across your Gmail and Google Workspace inboxes in Donezo Inbox. Sending, scheduling, forwarding and deleting wait for your approval unless you allow them.",
+  "displayName": "Donezo Inbox",
+  "version": "1.1.0",
+  "description": "Search, triage and answer email across all your Gmail, Google Workspace and Outlook inboxes, get ready for meetings, and give an AI agent an email address of its own. You choose what waits for your approval.",
   "author": {
-    "name": "Donezo Inbox",
-    "email": "support@donezoinbox.com",
+    "name": "KMF Ventures",
     "url": "https://donezoinbox.com"
   },
-  "homepage": "https://donezoinbox.com/integrations/claude-and-codex/",
+  "homepage": "https://donezoinbox.com/integrations/claude-and-codex/docs/",
   "repository": "https://github.com/ankurmans/donezo-claude-plugin",
   "license": "MIT",
   "keywords": [
     "email",
     "gmail",
+    "outlook",
     "google-workspace",
+    "microsoft-365",
     "inbox",
-    "triage",
-    "calendar"
+    "inbox-zero",
+    "email-triage",
+    "email-drafts",
+    "follow-up",
+    "unsubscribe",
+    "meeting-prep",
+    "agent-inbox"
   ],
-  "skills": [
-    "./skills/donezo-inbox"
-  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://donezoinbox.com/integrations/claude-and-codex/docs/",
+  "supportUrl": "https://donezoinbox.com/support/",
   "privacyPolicyUrl": "https://donezoinbox.com/privacy/",
-  "icon": "./.claude-plugin/icon.png"
+  "termsOfServiceUrl": "https://donezoinbox.com/terms/"
 }
